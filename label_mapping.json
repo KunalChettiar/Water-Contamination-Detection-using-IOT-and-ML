@@ -1,0 +1,6 @@
+{
+  "dry_sensor": 0,
+  "filtered": 1,
+  "salt_water": 2,
+  "tap": 3
+}

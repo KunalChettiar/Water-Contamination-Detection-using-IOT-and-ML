@@ -1,0 +1,38 @@
+{
+  "accuracy": 1.0,
+  "n_estimators": 100,
+  "max_depth": 10,
+  "features": [
+    "temperature",
+    "tds",
+    "turbidity"
+  ],
+  "classes": [
+    "dry_sensor",
+    "filtered",
+    "salt_water",
+    "tap"
+  ],
+  "class_mapping": {
+    "dry_sensor": 0,
+    "filtered": 1,
+    "salt_water": 2,
+    "tap": 3
+  },
+  "feature_importance": [
+    {
+      "feature": "tds",
+      "importance": 0.5117431703810777
+    },
+    {
+      "feature": "turbidity",
+      "importance": 0.28715597207432453
+    },
+    {
+      "feature": "temperature",
+      "importance": 0.20110085754459783
+    }
+  ],
+  "model_type": "RandomForest",
+  "num_classes": 4
+}
